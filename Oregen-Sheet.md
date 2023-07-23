@@ -1,3 +1,3 @@
 Oregen Sheet
 
-[Terra Fabrica Oregen.xlsx](https://github.com/mechobree/terrafabrica/files/12137194/Terra.Fabrica.Oregen.xlsx)
+https://docs.google.com/spreadsheets/d/1sW6BI7lf_J9nqTTA13ltWEvsUd7osGom/edit?usp=sharing&ouid=116305212927768222458&rtpof=true&sd=true
